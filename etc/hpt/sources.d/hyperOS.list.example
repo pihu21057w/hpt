@@ -1,0 +1,7 @@
+# HPT — Example source list
+# Place this file at /etc/hpt/sources.d/hyperOS.list
+# Format:  <url> [label]
+
+# Example:
+# https://packages.hyperos.example.com/stable  HyperOS-Stable
+# https://packages.hyperos.example.com/testing HyperOS-Testing

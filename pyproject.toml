@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "hpt"
+version = "1.0.0"
+description = "HyperOS Packaging Tool — a modern, beautiful frontend for hpkg"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "HyperOS Team" }]
+
+dependencies = [
+    "click>=8.1",
+    "rich>=13.7",
+    "packaging>=24.0",
+]
+
+[project.scripts]
+hpt = "hpt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hpt*"]
